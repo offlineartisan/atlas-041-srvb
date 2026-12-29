@@ -1,10 +1,16 @@
 # atlas-041-srvb
 
-Algorithmic reverb written in JavaScript / Elementary Audio
+**Diffusion room** · Place early reflections around a stereo source.
+
+![Atlas 041 Diffusion room CLAP editor with Scale, Diffuse, Damping and Blend controls](docs/screenshot.png)
+
+[More in Reverb and space](https://github.com/offlineartisan/gedk-atlas#reverb-and-space) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [elemaudio/srvb](https://github.com/elemaudio/srvb) (MIT) as a real-time stereo CLAP plugin (Audio Effect) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — Algorithmic reverb written in JavaScript / Elementary Audio
 
 ## Download (Linux & macOS CLAP)
 
